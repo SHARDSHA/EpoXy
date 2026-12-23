@@ -1,7 +1,8 @@
 {
- "name": "EpoXy",
-    "author": "Shardsha",
-    "repo": "SHARDSHA/EpoXy",
-    "screenshot": "screenshot.png",
-    "modes": ["light"]
+  "name": "EpoXy",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "author": "SHARDSHA",
+  "description": "CRT terminal interface with a clean, academic writing area"
 }
+
